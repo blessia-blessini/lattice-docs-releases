@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sun, 15 Nov 2026 19:40:40 +0000
+Date: Sun, 06 Dec 2026 18:32:52 +0000
 Description: Lattice, the Markdown editor
 Label: Lattice
 Origin: Lattice
 Suite: stable
 MD5Sum:
- 3d2732ca25011eb04aebc7146639d1b0             1218 main/binary-amd64/Packages
- d6df9a8c8bcbf3f7ebe28a0ea7e48e47              703 main/binary-amd64/Packages.gz
- 7cac30a40919d3a0d0bae79c2664cfb2             1218 main/binary-arm64/Packages
- 5078c87da1704773a3e8305535ff44f9              701 main/binary-arm64/Packages.gz
+ 2f1d9a908948b9e1e3d61302762a3e17             1218 main/binary-amd64/Packages
+ ae7d764d828aefe0cd33864b8649d235              705 main/binary-amd64/Packages.gz
+ 44ed89043a8150eb2f95ee093d041e72             1218 main/binary-arm64/Packages
+ d5f14151d5599b87c1578f7ada666ec0              704 main/binary-arm64/Packages.gz
 SHA1:
- 88fcc2545bf6af4e986c5f9c114be98ce70de361             1218 main/binary-amd64/Packages
- e944f3c394bab0620a8261bda8c9b8055b7d2693              703 main/binary-amd64/Packages.gz
- 9b37e3ed6b934bdb7aa3f0fec202075167b27418             1218 main/binary-arm64/Packages
- ffb03bfc9be049c925500796a276b3d7ebdd22af              701 main/binary-arm64/Packages.gz
+ df71477a9e6e3b907b4ab67fe0fc84940228e953             1218 main/binary-amd64/Packages
+ 15bd9dfb75074880aeabac745d091bc43f726578              705 main/binary-amd64/Packages.gz
+ d0ee2a566d484d2e5a4211859dd21559f8f10a47             1218 main/binary-arm64/Packages
+ 20fdaafc0ce7e69fc72d2501c21781e870c99f31              704 main/binary-arm64/Packages.gz
 SHA256:
- bdb1014f3d0579810669ac796a5c187d1dda522a634439f80a2e7f13b0bca8c4             1218 main/binary-amd64/Packages
- 20897ccbe925ab27397afa7295480416a1a6c50e09c1e2f58c9a1d49d1e55a37              703 main/binary-amd64/Packages.gz
- 2a3a551d40a7fb0249859a026a8f015ff297007f1e36cde62c31ea2b7178d4ba             1218 main/binary-arm64/Packages
- 55c548d32f14f8008a7c598fd9162f98838cf188794b535e8bb6c0ac49f5a121              701 main/binary-arm64/Packages.gz
+ 409e2fc96411a172e15a0f15ddb863129573a28a3c91e5f17a6152f39a4c2915             1218 main/binary-amd64/Packages
+ 00211fd1a36db6892acbf5bbce991f245a7e4d861e3c1c8773fb572260b53e82              705 main/binary-amd64/Packages.gz
+ 3fe14dce8a7f1888e607e27f2f3c524389b63813daf73cf3548e2253770d5de8             1218 main/binary-arm64/Packages
+ db6d8b1bd63cd0ae3351b029b181cad46ee69857c982f0b6990c83d0a750179b              704 main/binary-arm64/Packages.gz
 SHA512:
- 0119996acacb4e38261b1ef7084708a78ee61d9ed3004e64d1156b655b891675fd5091780d18eb5aa4e5cb5dc80e7071d933611e7909edc7d6604dcd094f5788             1218 main/binary-amd64/Packages
- 91c2ce7b74de65adf47717178d2f15e96cbee5996fbd8125f6b6f591b6d1df8dec536240015d61b727e353b83f59e32ef651f308a2312ed134f9796b9110f5b3              703 main/binary-amd64/Packages.gz
- ce60ee94ccfa4c555e808351db685ce696c1fa04ca96ce0dce05bd88afd3e7cd90037c4582fec6bdd1147321c9a2c9c426bd8b5f9be96b00163381d20b457e10             1218 main/binary-arm64/Packages
- efe4e7b21c4e65b4131d5579e290bdfd732fb0dc0b3e67e7b63a8266e45558a426f1cda15024a225277b390f8b09b14a56cde1165c3777aa6c2416ecc0b051fb              701 main/binary-arm64/Packages.gz
+ 8142b3d716971563341150fdea4ae533483ea1a71851de4e979bafe3565ec78fcca34f31780955f6852ca43f3c21d6b0a90207fad3981216cb2df485257739da             1218 main/binary-amd64/Packages
+ c9a83bad662043da6d747c63ea7930070f1e307cb04fe57733765e5d4d72b27716c738d4b49cc124b633eea94758dd9de953645a0ae9254aaeb44e6fe13f0ddd              705 main/binary-amd64/Packages.gz
+ 6ff6e0b0a26fca974c8bacec5c3d37f47522a8834df25f9b1d55cd5913c02e1f2e3faa0cf6d2efbeb6fc60dce565dd77c0e7021a8aa926ce7b035c4100d9aaf1             1218 main/binary-arm64/Packages
+ 0fdace8aed274e2127fe30df24553482f3b936e44a97cdcc5658470a76460c22120e241699eb65305d6da7bcd377ff9ba9c12665a5bf40a87068fd9c67cd8cc7              704 main/binary-arm64/Packages.gz

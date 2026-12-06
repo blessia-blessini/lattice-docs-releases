@@ -1,15 +1,15 @@
 Package: lattice
-Version: 0.3.61
+Version: 0.3.62
 Architecture: arm64
 Maintainer: Blessia Blessini
 Installed-Size: 22562
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Provides: lattice-md
-Filename: pool/main/l/lattice/lattice_0.3.61_arm64.deb
-Size: 8823210
-MD5sum: 6caea575929c777e4d16fe881ffbfeea
-SHA1: a99f6033cec3ccce0169825444ffcea46ee954b3
-SHA256: 0001c656be9cba72d3af4c1f49c7a2de6a92991b1f527c7cd825015c7ab8f65c
+Filename: pool/main/l/lattice/lattice_0.3.62_arm64.deb
+Size: 8806162
+MD5sum: 57baf3f52c422a7f370471d946037ff1
+SHA1: 25334545173b279cfc343ee94b1b6e5c11e4fbe0
+SHA256: aa8335f5e7852297de41e70e3fc57a0099d925df2ce3365c8ccfeb035768f5b1
 Priority: optional
 Description: A Markdown Editor that respects standards
  (none)
