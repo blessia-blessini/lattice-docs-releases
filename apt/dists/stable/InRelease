@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sun, 15 Nov 2026 00:03:43 +0000
+Description: Lattice, the Markdown editor
+Label: Lattice
+Origin: Lattice
+Suite: stable
+MD5Sum:
+ 27b33cfaab7ec0b446f6a03d22e2ad9f             1218 main/binary-amd64/Packages
+ 65d8589832c10a119ecb595dc4129cb8              705 main/binary-amd64/Packages.gz
+ 2c3c8e5cd8747d03e64b119f8a2c6cdf             1218 main/binary-arm64/Packages
+ f329e5b9f072c0e83697ba0cebd18e23              706 main/binary-arm64/Packages.gz
+SHA1:
+ facf723c9518d12bce99d20041f3ff8a54c3fc8d             1218 main/binary-amd64/Packages
+ e2c1fa7dab8d8a63a6bfb743b28903d6ffd0fc4d              705 main/binary-amd64/Packages.gz
+ 63bcd0e15edae1901d6897ed436cb9a571b147e1             1218 main/binary-arm64/Packages
+ a1a0abe4b3997856533d023fde5dd0ee518bc759              706 main/binary-arm64/Packages.gz
+SHA256:
+ 95ea7c22615cbc416826dd7c21cc44f2745dcc79522cd1dcfe61da9907ff2fb2             1218 main/binary-amd64/Packages
+ e0b57b40c7e2658a7b759ee1b227b0c972e320855ffb5e563a64f8871bfecc21              705 main/binary-amd64/Packages.gz
+ 43f432a554c3dbe88adc2f8e3a7a0729569ccf8d2f84f1726fa2ee3468421807             1218 main/binary-arm64/Packages
+ 4a62bbdd627536d906769ae12e0111b32199e5c36d159b04cd2285d7d97ef463              706 main/binary-arm64/Packages.gz
+SHA512:
+ 2c183c662d8df63c90fd0ab4d05dc919c4da4a1328c1b4fc3df621dfe51478ea18236210be1f89aa119187ad8345471baf360ae77bcf8f534d04c95b6ddbc64d             1218 main/binary-amd64/Packages
+ bc7ecde0f3db40f267f6b0d53c54175cfd0af274826a1c97fc5823e1d344141cdbcc14eabc737d80bb45b904456ef41f026ddb192c7e48f5429e17b2d0a1c163              705 main/binary-amd64/Packages.gz
+ aed08166f3bd24bb833df4dd5ea8e697d8d53d4335bffab8ec960973d8f5f561f49327c55172e662f1ce1633926661b96cc46b6cd0c297b12b61bfa7f9858c9c             1218 main/binary-arm64/Packages
+ e4775cd2cee26d6e5fd0efd85d904587fb873d8f54922f8225768f5b95f5827d0b4bf0956b120a31c1be2ab64ab754ea76c7509caeed8cb945e3be8a6c71d0f3              706 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQcZ3u0UteuffVCXt/+jnyX25Z2aAUCavj23wAKCRD+jnyX25Z2
+aA6kAQDbPYGb5QlzRMGUVdxWhupYbjolyMhtVw1DPlBBn6iqYAD+LQbsjlIMNJOo
+7HNugz7KknjiVcr2ZYbKdxU+LJf8kwU=
+=szRG
+-----END PGP SIGNATURE-----
