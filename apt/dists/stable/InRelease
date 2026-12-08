@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sun, 06 Dec 2026 18:32:52 +0000
+Date: Tue, 08 Dec 2026 09:07:17 +0000
 Description: Lattice, the Markdown editor
 Label: Lattice
 Origin: Lattice
 Suite: stable
 MD5Sum:
- 2f1d9a908948b9e1e3d61302762a3e17             1218 main/binary-amd64/Packages
- ae7d764d828aefe0cd33864b8649d235              705 main/binary-amd64/Packages.gz
- 44ed89043a8150eb2f95ee093d041e72             1218 main/binary-arm64/Packages
- d5f14151d5599b87c1578f7ada666ec0              704 main/binary-arm64/Packages.gz
+ 528b808fe28c637edd1b592ce305074a             1218 main/binary-amd64/Packages
+ 3284fa7f84911df00fee782ce3def68a              708 main/binary-amd64/Packages.gz
+ 343a5ef45b6197e337847b8ad725b31c             1218 main/binary-arm64/Packages
+ 4d09c3f15147521b79e1380024bb307c              705 main/binary-arm64/Packages.gz
 SHA1:
- df71477a9e6e3b907b4ab67fe0fc84940228e953             1218 main/binary-amd64/Packages
- 15bd9dfb75074880aeabac745d091bc43f726578              705 main/binary-amd64/Packages.gz
- d0ee2a566d484d2e5a4211859dd21559f8f10a47             1218 main/binary-arm64/Packages
- 20fdaafc0ce7e69fc72d2501c21781e870c99f31              704 main/binary-arm64/Packages.gz
+ aeae18737d0d53aa1869c8de349d0d43506dc1c6             1218 main/binary-amd64/Packages
+ 649ffd482cfb90d6c44dcc4f33a3e5c809aad4b1              708 main/binary-amd64/Packages.gz
+ a9dbb50c544969c5e117ad9807d1d25267563f61             1218 main/binary-arm64/Packages
+ 7f6f3bafccb8b1d372d4128832a4ab8144027535              705 main/binary-arm64/Packages.gz
 SHA256:
- 409e2fc96411a172e15a0f15ddb863129573a28a3c91e5f17a6152f39a4c2915             1218 main/binary-amd64/Packages
- 00211fd1a36db6892acbf5bbce991f245a7e4d861e3c1c8773fb572260b53e82              705 main/binary-amd64/Packages.gz
- 3fe14dce8a7f1888e607e27f2f3c524389b63813daf73cf3548e2253770d5de8             1218 main/binary-arm64/Packages
- db6d8b1bd63cd0ae3351b029b181cad46ee69857c982f0b6990c83d0a750179b              704 main/binary-arm64/Packages.gz
+ f663f1ec8fd9f23aa048de1c01ee9b42c5c5be26948b0118dd9b357e55ab2a9f             1218 main/binary-amd64/Packages
+ 6845f7308489ab7cfc30adda710172bc38d463f849d1d3a2a3a180703018ad72              708 main/binary-amd64/Packages.gz
+ 9a9f803101d38749836f19d86d6373a0e8e16dd29c8b41347be69a9ce1e74154             1218 main/binary-arm64/Packages
+ 0bcfb80579ed19ca2aba1a5970af1447b4f4a1dfc7219eb7598b121c7306cbb4              705 main/binary-arm64/Packages.gz
 SHA512:
- 8142b3d716971563341150fdea4ae533483ea1a71851de4e979bafe3565ec78fcca34f31780955f6852ca43f3c21d6b0a90207fad3981216cb2df485257739da             1218 main/binary-amd64/Packages
- c9a83bad662043da6d747c63ea7930070f1e307cb04fe57733765e5d4d72b27716c738d4b49cc124b633eea94758dd9de953645a0ae9254aaeb44e6fe13f0ddd              705 main/binary-amd64/Packages.gz
- 6ff6e0b0a26fca974c8bacec5c3d37f47522a8834df25f9b1d55cd5913c02e1f2e3faa0cf6d2efbeb6fc60dce565dd77c0e7021a8aa926ce7b035c4100d9aaf1             1218 main/binary-arm64/Packages
- 0fdace8aed274e2127fe30df24553482f3b936e44a97cdcc5658470a76460c22120e241699eb65305d6da7bcd377ff9ba9c12665a5bf40a87068fd9c67cd8cc7              704 main/binary-arm64/Packages.gz
+ 7d152387943820d9b4254059faee64b64eb5d4ef78da2d7b851b03825af612988451e874fa2187f38c59b832c811b76cc14346fd485afc13b97a8642f2aea7c9             1218 main/binary-amd64/Packages
+ 9f2fa61fd2e7672b19244e9563883e2185729365a03d03db87258c0a2e9e1f5a38634ebdfa8f27da3cc40d36febdf901ac530f5666b01c687caa43f092a1943c              708 main/binary-amd64/Packages.gz
+ 96aa31bfa57106ce9560f276bd0c84b8c9dff4e3d7601a898a4c8f4e9d94f73829ac2545c862e1fc859130698ec7b1b798287a09a4fba3c0a46fecfb557c290f             1218 main/binary-arm64/Packages
+ 1ff2da6548ff95f09d2fc01f6b26b34b92ad3b432ae8d4c4b79f2e4284a43946f2acec7824bdad94eb15976b7e80dd94f76e19b04caf5f3a5976d02c429ad82e              705 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQcZ3u0UteuffVCXt/+jnyX25Z2aAUCaxWqVAAKCRD+jnyX25Z2
-aMbrAP4lMiOE+lXGBfnxFUMtR2gVzlgVJ2KEUNo/6/1mu3eLmgD/eLSLbFJl0Eiy
-qrhFKd/G5bEUmASSd8LlSYo24G0S3Qw=
-=PIVN
+iHUEARYKAB0WIQQcZ3u0UteuffVCXt/+jnyX25Z2aAUCaxfIxQAKCRD+jnyX25Z2
+aPz6AQC8o7o2rZlPY/OM/e0MR7E4IkG8/mPbu00Pa8a3+RFzHQD/U8t8eeCFk2hK
+BpD+CHn0qkvBYDM17RzQv/RBYm+z4Qw=
+=Fj5g
 -----END PGP SIGNATURE-----
