@@ -1,19 +1,11 @@
 # Lattice v0.3.65
 **Released:** 2026-12-12 02:25 UTC
 ### Changes
-  <!-- INSERT BULLETS UNDER THIS LINE -->
-- REFACTOR: Release plan and gate move from scripts/foss to scripts/release
-- REFACTOR: Lattice calls Legattice 1.1.0 directly; AppImage check and audit runner move there (BL-12)
-- FIX: Audit time limit also lets the process exit; review cycle 3 of b-v0.3.65
-- FIX: Audit time limit holds with a process tree; review cycle 2 of b-v0.3.65
-- FIX: Act on review cycle 1 of b-v0.3.65 (stale FOSS docs and traces, audit time limit, code of conduct)
-- DOCS: Code of conduct names the maintainer instead of TheOwner
-- DOCS: Publish the code of conduct for human and AI contributors
-- fix: updated to v0.3.65
-- REFACTOR: FOSS logic moves into Legattice (BL-12); Lattice calls Legattice v1 and its release-files
-- CHORE: Update serde_json to 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650)
 - FEAT: Third-party notices made by Legattice; Lattice's own copy of that code removed
-- CHORE: bimped version and changelog
+- REFACTOR: FOSS logic moves into Legattice (BL-12); Lattice calls Legattice 1.1.0 directly, including the AppImage check and the audit runner
+- REFACTOR: Release plan and gate move from scripts/foss to scripts/release
+- DOCS: Publish the code of conduct for human and AI contributors
+- CHORE: Update serde_json to 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650)
 
 ## Installing Lattice (How and what download)
 
